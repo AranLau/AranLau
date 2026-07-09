@@ -39,14 +39,6 @@ Currently into: **Agentic Workflows**, **Reflexivity-based Systems**, **OCR × L
   <a href="https://www.python.org" target="_blank">
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" height="40"/>
   </a>
-  <!-- Shell -->
-  <a href="https://www.gnu.org/software/bash/" target="_blank">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bash/bash-original.svg" alt="bash" height="40"/>
-  </a>
-  <!-- PowerShell -->
-  <a href="https://learn.microsoft.com/en-us/powershell/" target="_blank">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/powershell/powershell-original.svg" alt="powershell" height="40"/>
-  </a>
   <!-- Git -->
   <a href="https://git-scm.com/" target="_blank">
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="git" height="40"/>
@@ -67,9 +59,6 @@ Currently into: **Agentic Workflows**, **Reflexivity-based Systems**, **OCR × L
   <a href="https://github.com/features/actions" target="_blank">
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/githubactions/githubactions-original.svg" alt="githubactions" height="40"/>
   </a>
-  <!-- OpenAI -->
-  <a href="https://platform.openai.com/" target="_blank">
-    <img src="https://raw.githubusercontent.com/simple-icons/simple-icons/master/icons/openai.svg" alt="openai" height="40"/>
   </a>
 </p>
 
