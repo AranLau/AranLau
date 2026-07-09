@@ -23,10 +23,6 @@ Currently into: **Agentic Workflows**, **Reflexivity-based Systems**, **OCR × L
 ## 🏆 GitHub Activity
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=AranLau&theme=onedark&column=-1&margin-w=15" />
-</p>
-
-<p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=AranLau&theme=merko&custom_title=AranLau%20Activity%20Graph&hide_border=true&point=FFFFFF&days=50" />
 </p>
 
