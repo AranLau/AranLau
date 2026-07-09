@@ -51,10 +51,6 @@ Currently into: **Agentic Workflows**, **Reflexivity-based Systems**, **OCR × L
   <a href="https://code.visualstudio.com/" target="_blank">
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg" alt="vscode" height="40"/>
   </a>
-  <!-- GitHub Actions -->
-  <a href="https://github.com/features/actions" target="_blank">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/githubactions/githubactions-original.svg" alt="githubactions" height="40"/>
-  </a>
   </a>
 </p>
 
