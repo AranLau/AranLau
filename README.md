@@ -12,8 +12,8 @@
 Just a bored nerd messing with **AI Agents** and **cognitive architectures**.
 一个折腾 AI Agent 和认知架构的无聊 NERD。
 
-Currently into: **Agentic Workflows**, **Reflexivity-based Systems**, **OCR × LLM**.
-沉迷于：Agent 工作流、基于反身性的系统、OCR 结合大模型。
+Currently into: **Agentic Workflows**, **Reflexivity-based Systems**.
+沉迷于：Agent 工作流、基于反身性的系统。
 
 *"The map is not the territory — but a good agent can redraw it."*
 *「地图不是疆域——但一个好的 Agent 可以重绘它。」*
