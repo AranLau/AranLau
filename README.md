@@ -20,14 +20,6 @@ Currently into: **Agentic Workflows**, **Reflexivity-based Systems**.
 
 ---
 
-## 🏆 GitHub Activity
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=AranLau&theme=merko&custom_title=AranLau%20Activity%20Graph&hide_border=true&point=FFFFFF&days=50" />
-</p>
-
----
-
 ## 🔧 工具箱 / Tools & Stack
 
 <p align="left">
